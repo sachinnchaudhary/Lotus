@@ -1,0 +1,13 @@
+[package]
+name = "env"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ureq = { version = "2", features = ["json"] }
+flate2 = "1"
+tar = "0.4" 
+

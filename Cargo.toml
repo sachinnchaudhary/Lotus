@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = ["env", "sandbox", "orchestrator"]
+
+[workspace.dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+

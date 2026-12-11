@@ -1,0 +1,32 @@
+# Rust build output
+target/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# torch cpp_extension JIT builds (trainer/ops.py)
+build/
+*.so
+
+# downloaded model (run.sh)
+models/
+
+# downloaded task data and repos (env/src/bin/fetch_*.rs)
+data/
+
+# run outputs: rollouts, trainer logs, benchmark results
+runs/
+*.jsonl
+
+# local scratch notes
+notes.txt
+context.txt
+modal/probe_results.json
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
