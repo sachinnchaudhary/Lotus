@@ -2,7 +2,6 @@
 
 Lotus is an optimized RL infrastructure, with custom training kernels, built around an RL environment of coding tasks. Lotus uses [rusglang](https://github.com/sachinnchaudhary/rusglang) as its inference engine, plus a standard PyTorch + Hugging Face trainer with the kernels embedded in it.
 
-Blog post: [Lotus](https://sachinnchaudhary.github.io/Lotus.html)
 
 ## Components
 
